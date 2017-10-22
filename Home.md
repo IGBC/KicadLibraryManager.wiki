@@ -1,0 +1,1 @@
+This is a homepage. Check back later when the project is fleshed out. For now I am using this as an idea scratchpad.
